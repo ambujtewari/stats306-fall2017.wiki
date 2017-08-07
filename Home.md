@@ -1,3 +1,3 @@
 Welcome to the stats306-fall2017 wiki!
 
-1. Sep 6: Introduction
+1. Sep 6: [Introduction](http://nbviewer.jupyter.org/github/ambujtewari/stats306-fall2017/blob/master/Lecture00.ipynb)
